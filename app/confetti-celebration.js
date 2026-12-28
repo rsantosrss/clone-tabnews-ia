@@ -30,7 +30,7 @@ export default function ConfettiCelebration() {
       setDimensions((prev) =>
         prev && prev.width === width && prev.height === height
           ? prev
-          : { width, height }
+          : { width, height },
       );
     }
 
