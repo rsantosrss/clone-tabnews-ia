@@ -40,4 +40,9 @@ describe("GET /api/v1/status", () => {
     expect(response.status).toBe(200);
     expect(body.dependencies.database.opened_connections).toBe(1);
   });
+
+  test("teste sem expect de propósito para validar check do ESLint", async () => {
+    const response = await fetch(`${nextServer.baseUrl}/api/v1/status`);
+    await response.body?.cancel();
+  });
 });
