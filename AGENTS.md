@@ -28,3 +28,4 @@ npm run format:check  # prettier --check .
 - Ao alterar código, validar com `npm run lint` e `npm run format:check`.
 - Não editar arquivos em `.agents/` ao formatar ou refatorar código do projeto.
 - Consultar a documentação oficial do Next.js instalada em `node_modules/next/dist/docs/` em caso de dúvidas sobre APIs ou configurações da versão instalada.
+- Toda rota precisa de um teste E2E que acesse o servidor e o banco de dados reais (sem mocks).
